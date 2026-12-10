@@ -1,0 +1,27 @@
+import "./utils.test";
+import "./benchmarkEntropy.test";
+import "./analysisAndUtils.test";
+import "./classicalAndService.test";
+import "./classicalAnalysis.test";
+import "./classicalEdge.test";
+import "./symmetric";
+import "./symmetricRoundtrip.test";
+import "./cbcPadding.test";
+import "./cbcExtended";
+import "./hashing.test";
+import "./hashProperties.test";
+import "./asymmetric.test";
+import "./bigintMath.test";
+import "./serviceIntegration.test";
+import "./edgeCases.test";
+import "./stepsSchema.test";
+import "./cryptoVectors.test";
+import "./cryptoServiceSteps.test";
+import "./classicalMultiKey.test";
+import "./bit0psExtended.test";
+import "./sboxExtended.test";
+import "./avalancheTest";
+
+console.log("\n========================================");
+console.log("TOATE SUITELE DE TESTE AU RULAT CU SUCCES");
+console.log("========================================");

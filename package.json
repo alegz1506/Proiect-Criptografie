@@ -1,0 +1,19 @@
+{
+  "name": "nucleu-criptografic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nucleu criptografic modular în TypeScript (clasic, simetric, hashing, asimetric)",
+  "main": "src/core/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx src/tests/runAll.ts",
+    "test:avalanche": "tsx src/tests/avalancheTest.ts",
+    "benchmark": "tsx src/tests/benchmarkRunner.ts",
+    "cli": "tsx src/tests/cliRunner.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
