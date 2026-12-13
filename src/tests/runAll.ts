@@ -21,6 +21,7 @@ import "./classicalMultiKey.test";
 import "./bit0psExtended.test";
 import "./sboxExtended.test";
 import "./avalancheTest";
+import "./backend.test";
 
 console.log("\n========================================");
 console.log("TOATE SUITELE DE TESTE AU RULAT CU SUCCES");
